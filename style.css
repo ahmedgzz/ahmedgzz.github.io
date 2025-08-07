@@ -1,0 +1,110 @@
+
+body {
+    margin: 0;
+}
+
+.home {
+    background-color: #0171f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px ;
+
+}
+.home-links a {
+    color: white;
+    padding: 5px 20px;
+    text-decoration: none;
+    border-radius: 15px;
+}
+.home-links a:hover {
+    background-color: #2386fe ;
+}
+
+
+
+.landing-page{
+    background-color: #0171f9;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px ;
+    align-items: center;
+    color: white;
+    border-radius: 0 0 50px 50px;
+}
+
+.landing-page-search input{
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    height: 30px;
+    padding-left: 10px;
+    padding-right: 50px;
+}
+
+.landing-page-search button{
+    position: absolute;
+    left: 250px;
+    height: 32px;
+    
+}
+
+
+
+.btn{
+    background-color: red ;
+    padding: 0 10px;
+    color: white;
+    border: none;
+    border-radius: 50px;
+
+}
+.btn:hover {
+    background-color: #f2858c ;
+}
+
+
+
+
+.product{
+    padding: 25px 50px ;
+
+}
+
+.card{
+    width: 200px;
+}
+
+.card-info{
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 5px 15px;
+    align-items: center;
+    border-radius: 50px;
+}
+
+.prod{
+    display: flex ;
+    gap: 200px;
+    align-items: last baseline;
+    justify-content: center;
+}
+
+
+
+
+.contact{
+    background-color: #e6ebf0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+}
+
+
+.vide{
+    padding: 15px 50px ;
+}
+
